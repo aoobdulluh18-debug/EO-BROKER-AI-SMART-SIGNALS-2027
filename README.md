@@ -1,0 +1,2 @@
+# EO-BROKER-AI-SMART-SIGNALS-2027
+AI Trading Signals for EO Broker - EUR/USD
